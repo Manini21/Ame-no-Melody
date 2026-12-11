@@ -9,6 +9,8 @@ Project Live: https://ame-no-melody.vercel.app/
 
 **Simple and Clean Interface:** A minimalist design that focuses on the beautiful visuals while providing essential weather information.
 
+It will be released soon for mobiles as well.
+
 # Technologies Used :rocket:
 **HTML:** For the basic structure and layout of the web page.
 
