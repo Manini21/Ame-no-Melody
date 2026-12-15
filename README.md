@@ -1,37 +1,37 @@
-# Ame-no-Melody: Anime Weather App :snowflake: 
-Ame-no-Melody is a simple and visually charming web application that provides real-time weather information with a unique anime-inspired twist. The app dynamically changes its background videos and ambient sound effects to reflect the current weather conditions, creating an immersive and relaxing user experience.
+# Ame-no-Melody ❄️
 
-Project Live: https://ame-no-melody.vercel.app/
-# Key Features :memo:
-**Dynamic Weather Visuals:** The background of the app changes to an animated video, beautifully illustrating conditions like rain, snow, clear skies, and storms.
+A weather app with a little anime magic.
 
-**Ambient Sound Effects:** Enjoy a calming and immersive experience with background sound effects that correspond to the weather.
+I've always been curious about how APIs work and wanted to get more hands-on experience fetching and using real-time data. At the same time, I wanted to work on something that let me explore my creative side rather than just build another conventional web app. That's how Ame-no-Melody came to life!
 
-**Simple and Clean Interface:** A minimalist design that focuses on the beautiful visuals while providing essential weather information.
+The idea was simple: combine real-time weather information with anime-inspired visuals, background videos, and ambient sounds that change with the weather.
 
-It will be released soon for mobiles as well.
+**[Live Demo](https://ame-no-melody.vercel.app/)**
 
-# Technologies Used :rocket:
-**HTML:** For the basic structure and layout of the web page.
+## Features
 
-**CSS:** For all the styling and visual presentation.
+- **Dynamic Weather Visuals:** Background videos change based on weather conditions like rain, snow, clear skies, and storms.
+- **Ambient Sounds:** Weather-specific background sounds for a more immersive experience.
+- **Real-Time Weather:** Fetches current weather information using an API.
+- **Minimal Interface:** Keeps the focus on the visuals while displaying essential weather details.
 
-**JavaScript:** Powers the app's core logic, fetching weather data and dynamically changing the background video and audio.
+## Tech Stack
 
-**Git LFS:** Used to efficiently manage the large video and audio files in the repository.
+- HTML
+- CSS
+- JavaScript
+- Weather API
+- Git LFS – for managing large video and audio assets.
 
-# How to Run Locally :dart:
+## Run Locally
 
-To get a local copy up and running, follow these simple steps.
+```bash
+git clone https://github.com/Manini21/Ame-no-Melody.git
+cd Ame-no-Melody
+```
 
-**1. Clone the repository:**
+Open `index.html` in your browser. No local server required.
 
-git clone: [https://github.com/Manini21/Ame-no-Melody.git](https://github.com/Manini21/Ame-no-Melody.git)
+## What I Learned
 
-**2. Navigate to the project directory:**
-
-```cd Ame-no-Melody```
-
-**3. Open the project:**
-
-Simply open the index.html file in your web browser. You do not need a local server to run this project.
+Working with APIs, handling asynchronous data, and using JavaScript to dynamically update the UI. I also got to experiment with animations, background media, and creating a visual experience that goes beyond functionality.
