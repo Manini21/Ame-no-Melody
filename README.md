@@ -1,4 +1,4 @@
-# Ame-no-Melody: Anime Weather App :snowflake:
+# Ame-no-Melody: Anime Weather App :snowflake: 
 Ame-no-Melody is a simple and visually charming web application that provides real-time weather information with a unique anime-inspired twist. The app dynamically changes its background videos and ambient sound effects to reflect the current weather conditions, creating an immersive and relaxing user experience.
 
 Project Live: https://ame-no-melody.vercel.app/
